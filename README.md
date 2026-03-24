@@ -7,7 +7,21 @@ DETR Reimplementation that is as minimal as posssible + visualisations.
 3. Why it's so hard to work with low resolution?
 4. Relation with RT Detr
 5. Comparison to my favourite detector
+
+
 https://github.com/facebookresearch/detr/tree/main
+
+## Need to have a look:
+.gitignore
+Dockerfile
+LICENSE
+engine.py
+hubconf.py
+main.py
+requirements.txt
+run_with_submitit.py
+test_all.py
+tox.ini
 ## Interesting Files (to me, for my needs)
 * datasets/coco_eval.py
 * datasets/transforms.py
